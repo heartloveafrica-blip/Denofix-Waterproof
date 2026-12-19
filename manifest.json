@@ -1,0 +1,30 @@
+
+{
+  "name": "DenoFix Waterproof",
+  "short_name": "DenoFix",
+  "description": "Professional waterproofing services and products from DenoFix Waterproof.",
+  "start_url": "/denofix-waterproof/index.php",
+  "scope": "/denofix-waterproof/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#087f8c",
+  "categories": [
+    "business",
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/images/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# Private configuration and credentials
+.env
+.env.*
+config/database.php
+
+# Database backups and exports
+*.sql
+*.sql.gz
+database-backup/
+backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code workspace settings
+.vscode/
+
+# Dependencies
+/vendor/
+node_modules/
+
+# Cache and temporary uploads
+/cache/
+tmp/
+temp/
+# Private configuration
+config/database.php
+.env
+.env.*
+
+# Database files and backups
+database/*.sql
+*.sql
+*.sql.gz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Private local settings
+config/local.php
+
+# Editor settings
+.vscode/

@@ -1,0 +1,19 @@
+﻿# Private database configuration
+config/database.php
+
+# Environment and private settings
+.env
+.env.*
+
+# Database exports and backups
+database/*.sql
+*.sql
+*.sql.gz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local editor settings
+.vscode/
